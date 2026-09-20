@@ -1,0 +1,64 @@
+{
+  "status": "prepared",
+  "source": "TotalSegmentator v1.0",
+  "excluded_patient": "s0864 (corrupted source CT)",
+  "split_seed": 42,
+  "image_size": [
+    256,
+    256
+  ],
+  "ct_window_hu": [
+    -1000.0,
+    1000.0
+  ],
+  "minimum_source_organ_pixels": 25,
+  "class_labels": {
+    "background": 0,
+    "lungs": 1,
+    "heart": 2,
+    "liver": 3,
+    "kidneys": 4,
+    "spleen": 5
+  },
+  "total_patients": 112,
+  "total_slices": 5000,
+  "source_overlap_pixels_resolved_by_label_order": 26557,
+  "splits": {
+    "train": {
+      "patients": 78,
+      "available_positive_slices": 16137,
+      "selected_slices": 3500,
+      "selected_organ_positive_slices": {
+        "lungs": 2543,
+        "heart": 959,
+        "liver": 1604,
+        "kidneys": 960,
+        "spleen": 959
+      }
+    },
+    "validation": {
+      "patients": 17,
+      "available_positive_slices": 3577,
+      "selected_slices": 750,
+      "selected_organ_positive_slices": {
+        "lungs": 533,
+        "heart": 181,
+        "liver": 329,
+        "kidneys": 220,
+        "spleen": 208
+      }
+    },
+    "test": {
+      "patients": 17,
+      "available_positive_slices": 3328,
+      "selected_slices": 750,
+      "selected_organ_positive_slices": {
+        "lungs": 498,
+        "heart": 175,
+        "liver": 369,
+        "kidneys": 262,
+        "spleen": 219
+      }
+    }
+  }
+}

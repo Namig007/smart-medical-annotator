@@ -1,0 +1,40 @@
+{
+  "source_case_count": 1204,
+  "audited_patient_count": 112,
+  "excluded_cases": {
+    "s0864": "Corrupted ct.nii.gz in the official version 1.0 archive"
+  },
+  "all_required_files_present": true,
+  "feasibility_thresholds": {
+    "positive_slices_per_organ": 1000,
+    "positive_patients_per_organ": 100
+  },
+  "thresholds_met": true,
+  "organs": {
+    "lungs": {
+      "patients_with_complete_masks": 112,
+      "patients_with_positive_slices": 112,
+      "total_positive_slices": 16457
+    },
+    "heart": {
+      "patients_with_complete_masks": 112,
+      "patients_with_positive_slices": 112,
+      "total_positive_slices": 6298
+    },
+    "liver": {
+      "patients_with_complete_masks": 112,
+      "patients_with_positive_slices": 112,
+      "total_positive_slices": 10773
+    },
+    "kidneys": {
+      "patients_with_complete_masks": 112,
+      "patients_with_positive_slices": 100,
+      "total_positive_slices": 6863
+    },
+    "spleen": {
+      "patients_with_complete_masks": 112,
+      "patients_with_positive_slices": 111,
+      "total_positive_slices": 6406
+    }
+  }
+}

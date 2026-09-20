@@ -1,0 +1,113 @@
+patient_id,split,study_type,source_split,lungs_positive_slices,heart_positive_slices,liver_positive_slices,kidneys_positive_slices,spleen_positive_slices
+s0011,train,ct neck-thorax-abdomen-pelvis,train,201,67,133,85,54
+s0024,train,ct thorax-abdomen,train,205,61,119,74,74
+s0038,train,ct neck-thorax-abdomen-pelvis,test,76,24,125,98,93
+s0040,train,ct thorax-abdomen-pelvis,test,188,71,109,92,73
+s0050,train,ct thorax-abdomen,train,190,66,126,67,74
+s0058,train,ct thorax-abdomen-pelvis,train,79,52,128,83,80
+s0059,train,ct thorax-abdomen-pelvis,train,144,58,108,107,104
+s0065,train,ct angiography neck-thx-abd-pelvis-leg,train,178,69,138,85,67
+s0071,train,ct thorax-abdomen-pelvis,train,170,55,104,74,52
+s0091,train,ct angiography neck-thx-abd-pelvis-leg,train,183,57,96,77,46
+s0102,train,ct thorax-abdomen,train,206,81,69,42,59
+s0123,train,ct neck-thorax-abdomen-pelvis,val,174,56,82,19,59
+s0141,train,ct neck-thorax-abdomen-pelvis,train,172,57,104,92,66
+s0145,train,ct angiography neck-thx-abd-pelvis-leg,train,190,59,113,79,69
+s0146,train,ct thorax-abdomen-pelvis,train,174,62,49,0,31
+s0162,train,ct thorax-abdomen-pelvis,train,182,55,56,0,34
+s0163,train,ct angiography neck-thx-abd-pelvis-leg,train,213,78,135,74,66
+s0165,train,ct thorax-abdomen,train,80,30,80,13,56
+s0175,train,ct thorax-abdomen-pelvis,train,146,66,19,0,3
+s0199,train,ct thorax-abdomen-pelvis,train,54,41,54,2,42
+s0227,train,ct thorax-abdomen-pelvis,train,54,35,142,94,74
+s0241,train,ct thorax-abdomen-pelvis,train,160,57,50,2,31
+s0248,train,ct neck-thorax-abdomen-pelvis,train,55,25,112,77,69
+s0260,train,ct neck-thorax-abdomen-pelvis,train,47,31,115,79,85
+s0285,train,ct thorax-abdomen-pelvis,train,170,54,42,7,42
+s0287,train,ct angiography neck-thx-abd-pelvis-leg,train,152,61,107,79,54
+s0291,train,ct neck-thorax-abdomen-pelvis,test,71,25,114,82,47
+s0299,train,ct thorax-abdomen,train,165,63,55,11,39
+s0300,train,ct thorax-abdomen-pelvis,train,45,11,99,80,40
+s0307,train,ct neck-thorax-abdomen-pelvis,train,64,22,85,59,51
+s0321,train,ct neck-thorax-abdomen-pelvis,train,76,31,129,92,63
+s0322,train,ct thorax-abdomen-pelvis,train,178,67,60,0,37
+s0327,train,ct angiography neck-thx-abd-pelvis-leg,train,152,78,93,68,63
+s0331,train,ct thorax-abdomen,train,176,73,74,45,57
+s0332,train,ct thorax-abdomen-pelvis,train,177,58,119,87,48
+s0334,train,ct neck-thorax-abdomen-pelvis,train,134,65,107,81,82
+s0336,train,ct angiography neck-thx-abd-pelvis-leg,train,130,62,47,0,28
+s0341,train,ct thorax-abdomen,train,53,20,121,82,57
+s0344,train,ct thorax-abdomen-pelvis,train,149,59,114,86,66
+s0347,train,ct angiography neck-thx-abd-pelvis-leg,train,130,61,27,0,10
+s0354,train,ct thorax-abdomen,train,198,74,70,30,61
+s0355,train,ct thorax-abdomen,train,62,36,125,80,68
+s0367,train,ct angiography neck-thx-abd-pelvis-leg,train,194,72,53,13,32
+s0369,train,ct neck-thorax-abdomen-pelvis,train,178,61,111,81,84
+s0370,train,ct thorax-abdomen-pelvis,train,162,59,114,76,60
+s0371,train,ct thorax-abdomen-pelvis,train,163,61,113,75,41
+s0375,train,ct thorax-abdomen-pelvis,train,176,67,121,71,87
+s0376,train,ct angiography neck-thx-abd-pelvis-leg,train,155,65,50,0,35
+s0383,train,ct thorax-abdomen-pelvis,train,160,59,91,84,35
+s0389,train,ct angiography neck-thx-abd-pelvis-leg,train,109,60,44,0,18
+s0393,train,ct angiography neck-thx-abd-pelvis-leg,train,185,71,58,8,47
+s0394,train,ct thorax-abdomen,train,184,71,110,58,52
+s0402,train,ct thorax-abdomen-pelvis,train,155,61,124,84,49
+s0420,train,ct angiography neck-thx-abd-pelvis-leg,val,208,76,54,13,34
+s0421,train,ct thorax-abdomen-pelvis,train,157,61,56,0,23
+s0422,train,ct thorax-abdomen,train,186,74,99,62,51
+s0428,train,ct thorax-abdomen,train,63,36,163,102,134
+s0431,train,ct angiography neck-thx-abd-pelvis-leg,train,182,72,91,45,37
+s0433,train,ct thorax-abdomen,train,145,62,66,15,51
+s0436,train,ct thorax-abdomen-pelvis,train,176,74,111,95,79
+s0438,train,ct thorax-abdomen,train,160,65,63,20,47
+s0446,train,ct thorax-abdomen-pelvis,train,196,74,86,88,65
+s0447,train,ct thorax-abdomen-pelvis,train,182,63,101,76,55
+s0456,train,ct neck-thorax-abdomen-pelvis,train,164,67,120,68,61
+s0461,train,ct neck-thorax-abdomen-pelvis,train,203,72,129,65,71
+s0467,train,ct angiography neck-thx-abd-pelvis-leg,train,130,57,128,81,65
+s0470,train,ct thorax-abdomen,test,205,80,67,23,52
+s0472,train,ct thorax-abdomen-pelvis,train,164,59,97,77,52
+s0473,train,ct thorax-abdomen,train,60,23,88,71,52
+s0476,train,ct neck-thorax-abdomen-pelvis,train,210,67,89,69,19
+s0483,train,ct thorax-abdomen-pelvis,train,192,70,122,112,65
+s0484,train,ct thorax-abdomen-pelvis,train,173,66,102,85,53
+s0500,train,ct neck-thorax-abdomen-pelvis,train,55,24,116,75,101
+s0502,train,ct thorax-abdomen-pelvis,train,191,63,126,99,92
+s0509,train,ct thorax-abdomen,train,75,51,136,116,78
+s0516,train,ct thorax-abdomen-pelvis,train,197,68,118,73,76
+s0543,train,ct thorax-abdomen-pelvis,test,169,62,176,102,76
+s0546,train,ct thorax-abdomen-pelvis,val,202,63,113,87,61
+s0004,validation,ct thorax-abdomen-pelvis,train,148,62,114,91,125
+s0174,validation,ct neck-thorax-abdomen-pelvis,train,43,27,91,94,69
+s0190,validation,ct thorax-abdomen-pelvis,train,35,7,115,62,67
+s0196,validation,ct angiography neck-thx-abd-pelvis-leg,train,134,57,89,64,64
+s0350,validation,ct thorax-abdomen-pelvis,train,148,58,123,73,53
+s0362,validation,ct neck-thorax-abdomen-pelvis,train,178,65,81,81,35
+s0377,validation,ct angiography neck-thx-abd-pelvis-leg,train,164,62,33,0,14
+s0408,validation,ct neck-thorax-abdomen-pelvis,train,181,56,107,64,63
+s0429,validation,ct thorax-abdomen-pelvis,train,190,65,111,81,54
+s0440,validation,ct thorax-abdomen-pelvis,test,170,62,100,74,54
+s0487,validation,ct thorax-abdomen-pelvis,train,173,76,53,4,44
+s0494,validation,ct thorax-abdomen,train,201,68,118,106,39
+s0498,validation,ct thorax-abdomen-pelvis,train,190,70,64,30,52
+s0499,validation,ct thorax-abdomen,test,176,57,100,71,61
+s0510,validation,ct neck-thorax-abdomen-pelvis,train,184,66,76,7,53
+s0519,validation,ct thorax-abdomen-pelvis,train,181,61,103,70,50
+s0542,validation,ct thorax-abdomen,train,61,38,104,83,90
+s0028,test,ct neck-thorax-abdomen-pelvis,train,157,58,100,70,61
+s0029,test,ct thorax-abdomen-pelvis,test,175,67,72,69,62
+s0070,test,ct neck-thorax-abdomen-pelvis,train,190,67,105,67,49
+s0086,test,ct neck-thorax-abdomen-pelvis,train,186,62,92,78,54
+s0089,test,ct neck-thorax-abdomen-pelvis,train,71,21,92,64,53
+s0108,test,ct neck-thorax-abdomen-pelvis,train,59,16,113,81,92
+s0192,test,ct neck-thorax-abdomen-pelvis,train,45,16,100,89,59
+s0212,test,ct thorax-abdomen,train,61,52,135,86,81
+s0250,test,ct neck-thorax-abdomen-pelvis,train,64,24,116,82,78
+s0353,test,ct thorax-abdomen,train,85,46,47,0,0
+s0401,test,ct thorax-abdomen,train,53,22,112,67,44
+s0423,test,ct neck-thorax-abdomen-pelvis,test,196,64,112,94,68
+s0437,test,ct thorax-abdomen,train,176,58,47,0,29
+s0455,test,ct thorax-abdomen,train,180,70,72,40,36
+s0477,test,ct neck-thorax-abdomen-pelvis,train,169,85,104,90,68
+s0507,test,ct neck-thorax-abdomen-pelvis,train,184,68,108,67,68
+s0536,test,ct neck-thorax-abdomen-pelvis,train,180,56,104,111,53

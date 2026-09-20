@@ -1,0 +1,212 @@
+{
+  "status": "passed",
+  "checkpoint": "outputs/colab_training/results/best_model.pt",
+  "checkpoint_epoch": 32,
+  "test_slices": 750,
+  "test_patients": 17,
+  "primary_pixel_aggregated_metrics": {
+    "mean_dice": 0.9004886427527167,
+    "mean_iou": 0.8260549373376664,
+    "per_organ": {
+      "lungs": {
+        "dice": 0.9750013632338068,
+        "iou": 0.9512221072897048
+      },
+      "heart": {
+        "dice": 0.7755801532991995,
+        "iou": 0.6334266431480663
+      },
+      "liver": {
+        "dice": 0.9450567999030857,
+        "iou": 0.8958366666720022
+      },
+      "kidneys": {
+        "dice": 0.929974277500496,
+        "iou": 0.8691139455305451
+      },
+      "spleen": {
+        "dice": 0.876830619826995,
+        "iou": 0.7806753240480134
+      }
+    }
+  },
+  "patient_level_metrics": {
+    "mean_macro_dice": 0.8924137319836919,
+    "std_macro_dice": 0.14407765360578956,
+    "mean_macro_dice_95ci": [
+      0.8174759439095283,
+      0.9428485118198054
+    ],
+    "mean_macro_iou": 0.8410910606249574,
+    "std_macro_iou": 0.14949058534468201,
+    "mean_macro_iou_95ci": [
+      0.7639111418500846,
+      0.8976044936464705
+    ],
+    "per_organ": {
+      "lungs": {
+        "patients_with_organ": 17,
+        "mean_dice": 0.9600667794939501,
+        "std_dice": 0.07545584229352915,
+        "mean_dice_95ci": [
+          0.9189551264586899,
+          0.9875009315479606
+        ],
+        "mean_iou": 0.9312779985289147,
+        "std_iou": 0.11843295935357194,
+        "mean_iou_95ci": [
+          0.8677074188490602,
+          0.9753367624705215
+        ]
+      },
+      "heart": {
+        "patients_with_organ": 17,
+        "mean_dice": 0.8589478199487578,
+        "std_dice": 0.20493533927802945,
+        "mean_dice_95ci": [
+          0.7489420917629106,
+          0.9318996672989374
+        ],
+        "mean_iou": 0.7899347302710353,
+        "std_iou": 0.22144732155051686,
+        "mean_iou_95ci": [
+          0.6747128222650711,
+          0.8730969851995833
+        ]
+      },
+      "liver": {
+        "patients_with_organ": 17,
+        "mean_dice": 0.9013282671799544,
+        "std_dice": 0.23285356637574203,
+        "mean_dice_95ci": [
+          0.7857047193383695,
+          0.9633730094014389
+        ],
+        "mean_iou": 0.8651641152243146,
+        "std_iou": 0.22495257409598143,
+        "mean_iou_95ci": [
+          0.7516070304878367,
+          0.9296534001797533
+        ]
+      },
+      "kidneys": {
+        "patients_with_organ": 15,
+        "mean_dice": 0.9135608163935218,
+        "std_dice": 0.0849492388003591,
+        "mean_dice_95ci": [
+          0.866684278886464,
+          0.946754676678968
+        ],
+        "mean_iou": 0.8498001994112067,
+        "std_iou": 0.12265903960704808,
+        "mean_iou_95ci": [
+          0.7828744105972999,
+          0.8995117627124559
+        ]
+      },
+      "spleen": {
+        "patients_with_organ": 16,
+        "mean_dice": 0.8875615393582307,
+        "std_dice": 0.1555488321559791,
+        "mean_dice_95ci": [
+          0.8058528638607323,
+          0.9508117279327355
+        ],
+        "mean_iou": 0.8239749874093396,
+        "std_iou": 0.20059997460021878,
+        "mean_iou_95ci": [
+          0.7205917987072361,
+          0.9083064658099244
+        ]
+      }
+    }
+  },
+  "quality_check": {
+    "blank_test_slices": 2,
+    "blank_slice_ids": [
+      "s0192_z0294",
+      "s0212_z0326"
+    ],
+    "nonblank_sensitivity_mean_dice": 0.9013898648725773,
+    "nonblank_sensitivity_mean_iou": 0.8276504194935297,
+    "primary_metrics_include_blank_slices": true
+  },
+  "reproduction": {
+    "training_metrics_reproduced": true,
+    "maximum_per_organ_dice_difference": 6.960315673265605e-06
+  },
+  "good_examples": [
+    {
+      "organ": "lungs",
+      "patient_id": "s0070",
+      "slice_index": 194,
+      "dice": 0.9954353058346985,
+      "image_path": "data/prepared/images/test/s0070_z0194.png"
+    },
+    {
+      "organ": "heart",
+      "patient_id": "s0455",
+      "slice_index": 47,
+      "dice": 0.9789963123330132,
+      "image_path": "data/prepared/images/test/s0455_z0047.png"
+    },
+    {
+      "organ": "liver",
+      "patient_id": "s0536",
+      "slice_index": 218,
+      "dice": 0.9928651059093796,
+      "image_path": "data/prepared/images/test/s0536_z0218.png"
+    },
+    {
+      "organ": "kidneys",
+      "patient_id": "s0212",
+      "slice_index": 217,
+      "dice": 0.9815332960303053,
+      "image_path": "data/prepared/images/test/s0212_z0217.png"
+    },
+    {
+      "organ": "spleen",
+      "patient_id": "s0212",
+      "slice_index": 230,
+      "dice": 0.9915091755695002,
+      "image_path": "data/prepared/images/test/s0212_z0230.png"
+    }
+  ],
+  "failure_examples": [
+    {
+      "organ": "lungs",
+      "patient_id": "s0353",
+      "slice_index": 227,
+      "dice": 0.5440806051082108,
+      "image_path": "data/prepared/images/test/s0353_z0227.png"
+    },
+    {
+      "organ": "heart",
+      "patient_id": "s0353",
+      "slice_index": 272,
+      "dice": 1.2377769524399334e-10,
+      "image_path": "data/prepared/images/test/s0353_z0272.png"
+    },
+    {
+      "organ": "liver",
+      "patient_id": "s0353",
+      "slice_index": 253,
+      "dice": 1.2777919753031187e-10,
+      "image_path": "data/prepared/images/test/s0353_z0253.png"
+    },
+    {
+      "organ": "kidneys",
+      "patient_id": "s0536",
+      "slice_index": 106,
+      "dice": 1.4388489187930231e-09,
+      "image_path": "data/prepared/images/test/s0536_z0106.png"
+    },
+    {
+      "organ": "spleen",
+      "patient_id": "s0108",
+      "slice_index": 185,
+      "dice": 5.714285681632653e-09,
+      "image_path": "data/prepared/images/test/s0108_z0185.png"
+    }
+  ]
+}

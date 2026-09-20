@@ -1,0 +1,96 @@
+{
+  "geometry": {
+    "width": {
+      "minimum": 47.0,
+      "median": 258.0,
+      "maximum": 437.0
+    },
+    "height": {
+      "minimum": 95.0,
+      "median": 251.0,
+      "maximum": 430.0
+    },
+    "slices": {
+      "minimum": 62.0,
+      "median": 325.0,
+      "maximum": 835.0
+    },
+    "spacing_x": {
+      "minimum": 1.5,
+      "median": 1.5,
+      "maximum": 1.5
+    },
+    "spacing_y": {
+      "minimum": 1.5,
+      "median": 1.5,
+      "maximum": 1.5
+    },
+    "spacing_z": {
+      "minimum": 1.5,
+      "median": 1.5,
+      "maximum": 1.5
+    }
+  },
+  "intensity_hu": {
+    "sampled_patient_count": 10,
+    "sampled_ranges": [
+      {
+        "patient_id": "s0004",
+        "minimum": -1190.0,
+        "maximum": 3013.0
+      },
+      {
+        "patient_id": "s0071",
+        "minimum": -1097.0,
+        "maximum": 3172.0
+      },
+      {
+        "patient_id": "s0165",
+        "minimum": -1247.0,
+        "maximum": 1621.0
+      },
+      {
+        "patient_id": "s0285",
+        "minimum": -1641.0,
+        "maximum": 3666.0
+      },
+      {
+        "patient_id": "s0336",
+        "minimum": -1032.0,
+        "maximum": 2520.0
+      },
+      {
+        "patient_id": "s0371",
+        "minimum": -1081.0,
+        "maximum": 3371.0
+      },
+      {
+        "patient_id": "s0422",
+        "minimum": -1040.0,
+        "maximum": 3300.0
+      },
+      {
+        "patient_id": "s0455",
+        "minimum": -1875.0,
+        "maximum": 4018.0
+      },
+      {
+        "patient_id": "s0494",
+        "minimum": -3661.0,
+        "maximum": 3350.0
+      },
+      {
+        "patient_id": "s0546",
+        "minimum": -1186.0,
+        "maximum": 3400.0
+      }
+    ],
+    "sampled_percentiles": {
+      "0.1": -3089.0,
+      "1": -3024.0,
+      "50": -924.0,
+      "99": 372.0,
+      "99.9": 995.89
+    }
+  }
+}

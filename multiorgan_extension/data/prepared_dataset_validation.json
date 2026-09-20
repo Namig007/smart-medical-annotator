@@ -1,0 +1,51 @@
+{
+  "status": "passed",
+  "total_pairs": 5000,
+  "slice_counts": {
+    "test": 750,
+    "train": 3500,
+    "validation": 750
+  },
+  "patient_counts": {
+    "test": 17,
+    "train": 78,
+    "validation": 17
+  },
+  "organ_positive_mask_counts_after_resize": {
+    "train": {
+      "liver": 1615,
+      "kidneys": 966,
+      "lungs": 2567,
+      "spleen": 965,
+      "heart": 972
+    },
+    "validation": {
+      "kidneys": 223,
+      "spleen": 208,
+      "liver": 332,
+      "lungs": 535,
+      "heart": 183
+    },
+    "test": {
+      "kidneys": 264,
+      "liver": 374,
+      "spleen": 222,
+      "lungs": 501,
+      "heart": 182
+    }
+  },
+  "patient_leakage": false,
+  "image_size": [
+    256,
+    256
+  ],
+  "allowed_mask_labels": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "sample_figure": "outputs/prepared_data_samples.png"
+}

@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Smart Medical Annotator: a university project for five-organ segmentation on 2D CT slices.">
+  <title>Smart Medical Annotator</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Smart Medical Annotator home">
+      <img src="assets/logo.svg" alt="" width="38" height="38">
+      <span>Smart Medical Annotator</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#method">Method</a>
+      <a href="#demo">Results explorer</a>
+      <a href="#evaluation">Evaluation</a>
+      <a href="#limitations">Limitations</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section-shell">
+      <div class="hero-copy">
+        <p class="eyebrow">University segmentation project</p>
+        <h1>Five-organ annotation on 2D CT slices</h1>
+        <p class="hero-summary">
+          A 2D U-Net segments lungs, heart, liver, kidneys and spleen. The
+          extension uses a patient-level split, training-only augmentation and
+          evaluation on 750 held-out slices from 17 patients.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#demo">Explore predictions</a>
+          <a class="button secondary" href="SMART_ANNOTATOR.md">Read project notes</a>
+        </div>
+        <p class="disclaimer">Research and education only. This is not a diagnostic system.</p>
+      </div>
+
+      <div class="hero-visual" aria-label="Example heart segmentation">
+        <div class="scan-frame hero-scan">
+          <img src="assets/demo/s0455_z0047.png" alt="Axial CT slice">
+          <img class="scan-overlay" src="assets/demo/s0455_z0047_prediction.png" alt="Model prediction overlay">
+        </div>
+        <div class="hero-caption">
+          <span><i class="dot heart"></i>Held-out heart example</span>
+          <strong>Dice 0.979</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="metric-strip" aria-label="Main project results">
+      <article><strong>5,000</strong><span>prepared CT slices</span></article>
+      <article><strong>112</strong><span>patients</span></article>
+      <article><strong>0.9005</strong><span>mean test Dice</span></article>
+      <article><strong>0.8261</strong><span>mean test IoU</span></article>
+      <article><strong>32</strong><span>selected epoch</span></article>
+    </section>
+
+    <section id="method" class="content-section section-shell">
+      <div class="section-heading">
+        <p class="eyebrow">Method</p>
+        <h2>From public CT volumes to a reproducible 2D experiment</h2>
+        <p>Patients were assigned to one split before any slices were selected.</p>
+      </div>
+
+      <div class="pipeline">
+        <article>
+          <span class="step-number">01</span>
+          <h3>Audit</h3>
+          <p>112 usable de-identified TotalSegmentator examinations were selected.</p>
+        </article>
+        <article>
+          <span class="step-number">02</span>
+          <h3>Prepare</h3>
+          <p>Axial slices were windowed to −1000–1000 HU and resized to 256 × 256.</p>
+        </article>
+        <article>
+          <span class="step-number">03</span>
+          <h3>Train</h3>
+          <p>A six-class 2D U-Net was trained for 100 epochs on a Colab T4 GPU.</p>
+        </article>
+        <article>
+          <span class="step-number">04</span>
+          <h3>Evaluate</h3>
+          <p>The checkpoint with the highest validation Dice was tested once.</p>
+        </article>
+      </div>
+
+      <div class="split-panel">
+        <div>
+          <h3>Patient-level data split</h3>
+          <p>
+            All slices from a patient remain in one set. This prevents adjacent
+            slices from the same examination leaking into validation or testing.
+          </p>
+          <div class="split-bar" aria-label="70 percent training, 15 percent validation, 15 percent testing">
+            <span class="train" style="width:70%">70%</span>
+            <span class="validation" style="width:15%">15%</span>
+            <span class="test" style="width:15%">15%</span>
+          </div>
+        </div>
+        <table>
+          <thead><tr><th>Set</th><th>Patients</th><th>Slices</th></tr></thead>
+          <tbody>
+            <tr><td><i class="split-key train"></i>Training</td><td>78</td><td>3,500</td></tr>
+            <tr><td><i class="split-key validation"></i>Validation</td><td>17</td><td>750</td></tr>
+            <tr><td><i class="split-key test"></i>Test</td><td>17</td><td>750</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="demo" class="content-section demo-section">
+      <div class="section-shell">
+        <div class="section-heading light">
+          <p class="eyebrow">Interactive results explorer</p>
+          <h2>Compare reference masks with model predictions</h2>
+          <p>These examples come from the held-out test set and were not used to select the model.</p>
+        </div>
+
+        <div class="demo-controls">
+          <label for="case-select">Example</label>
+          <select id="case-select">
+            <option value="lungs">Lungs — s0070 z0194</option>
+            <option value="heart">Heart — s0455 z0047</option>
+            <option value="liver">Liver — s0536 z0218</option>
+            <option value="kidneys">Kidneys — s0212 z0217</option>
+            <option value="spleen">Spleen — s0212 z0230</option>
+          </select>
+          <label for="opacity">Overlay opacity <output id="opacity-value">78%</output></label>
+          <input id="opacity" type="range" min="10" max="100" value="78">
+        </div>
+
+        <div class="case-summary" aria-live="polite">
+          <span id="case-organ" class="organ-pill lungs">Lungs</span>
+          <span>Case <strong id="case-id">s0070 z0194</strong></span>
+          <span>Organ Dice <strong id="case-dice">0.995</strong></span>
+          <span>Checkpoint <strong>epoch 32</strong></span>
+        </div>
+
+        <div class="comparison-grid">
+          <figure>
+            <div class="scan-frame"><img id="original-image" src="assets/demo/s0070_z0194.png" alt="Original CT slice"></div>
+            <figcaption>Original CT slice</figcaption>
+          </figure>
+          <figure>
+            <div class="scan-frame">
+              <img id="reference-image" src="assets/demo/s0070_z0194.png" alt="CT slice with reference mask">
+              <img id="reference-overlay" class="scan-overlay adjustable-overlay" src="assets/demo/s0070_z0194_reference.png" alt="Reference label overlay">
+            </div>
+            <figcaption>Reference mask</figcaption>
+          </figure>
+          <figure>
+            <div class="scan-frame">
+              <img id="prediction-image" src="assets/demo/s0070_z0194.png" alt="CT slice with predicted mask">
+              <img id="prediction-overlay" class="scan-overlay adjustable-overlay" src="assets/demo/s0070_z0194_prediction.png" alt="Predicted label overlay">
+            </div>
+            <figcaption>Model prediction</figcaption>
+          </figure>
+        </div>
+
+        <div class="organ-legend" aria-label="Organ colors">
+          <span><i class="dot lungs"></i>Lungs</span>
+          <span><i class="dot heart"></i>Heart</span>
+          <span><i class="dot liver"></i>Liver</span>
+          <span><i class="dot kidneys"></i>Kidneys</span>
+          <span><i class="dot spleen"></i>Spleen</span>
+        </div>
+        <p class="static-note">
+          This hosted page presents saved test predictions. Uploading a new CT
+          image and editing a mask require the local Python application because
+          GitHub Pages does not run the PyTorch backend.
+        </p>
+      </div>
+    </section>
+
+    <section id="evaluation" class="content-section section-shell">
+      <div class="section-heading">
+        <p class="eyebrow">Evaluation</p>
+        <h2>Performance on held-out patients</h2>
+        <p>Scores aggregate pixels across all 750 test slices. Background is excluded from the mean.</p>
+      </div>
+
+      <div class="evaluation-layout">
+        <div class="table-card">
+          <table class="results-table">
+            <thead><tr><th>Organ</th><th>Dice</th><th>IoU</th></tr></thead>
+            <tbody>
+              <tr><td><i class="dot lungs"></i>Lungs</td><td>0.9750</td><td>0.9512</td></tr>
+              <tr><td><i class="dot heart"></i>Heart</td><td>0.7756</td><td>0.6334</td></tr>
+              <tr><td><i class="dot liver"></i>Liver</td><td>0.9451</td><td>0.8958</td></tr>
+              <tr><td><i class="dot kidneys"></i>Kidneys</td><td>0.9300</td><td>0.8691</td></tr>
+              <tr><td><i class="dot spleen"></i>Spleen</td><td>0.8768</td><td>0.7807</td></tr>
+            </tbody>
+            <tfoot><tr><td>Mean</td><td>0.9005</td><td>0.8261</td></tr></tfoot>
+          </table>
+        </div>
+        <a class="figure-card" href="assets/per_organ_metrics.png" target="_blank" rel="noreferrer">
+          <img src="assets/per_organ_metrics.png" alt="Per-organ Dice and IoU bar chart">
+          <span>Open full-size metrics chart</span>
+        </a>
+      </div>
+
+      <div class="figure-grid">
+        <a class="figure-card wide" href="assets/training_curves.png" target="_blank" rel="noreferrer">
+          <img src="assets/training_curves.png" alt="Training and validation loss, Dice and IoU across 100 epochs">
+          <span>100-epoch training curves</span>
+        </a>
+        <a class="figure-card" href="assets/confusion_matrix.png" target="_blank" rel="noreferrer">
+          <img src="assets/confusion_matrix.png" alt="Normalized confusion matrix">
+          <span>Normalized confusion matrix</span>
+        </a>
+      </div>
+
+      <div class="examples-links">
+        <a href="assets/good_examples.png" target="_blank" rel="noreferrer">View five good examples</a>
+        <a href="assets/failure_examples.png" target="_blank" rel="noreferrer">View five failure examples</a>
+      </div>
+    </section>
+
+    <section id="limitations" class="content-section limitations-section">
+      <div class="section-shell limitations-grid">
+        <div class="section-heading light">
+          <p class="eyebrow">Scope and limitations</p>
+          <h2>A proof of concept, not a clinical product</h2>
+          <p>The results are encouraging, but the experiment remains intentionally limited.</p>
+        </div>
+        <ul>
+          <li>The network processes individual slices without 3D context.</li>
+          <li>The dataset contains 112 patients and no external hospital test set.</li>
+          <li>Heart and small boundary regions remain the most difficult cases.</li>
+          <li>Uploaded images require the same CT windowing and preprocessing.</li>
+          <li>Clinical use would require specialist review and broader validation.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <strong>Smart Medical Annotator</strong>
+      <span>2D CT multi-organ segmentation project</span>
+    </div>
+    <p>Dataset source: <a href="https://doi.org/10.5281/zenodo.6802614" target="_blank" rel="noreferrer">TotalSegmentator v1.0</a></p>
+  </footer>
+
+  <script src="assets/site.js"></script>
+</body>
+</html>

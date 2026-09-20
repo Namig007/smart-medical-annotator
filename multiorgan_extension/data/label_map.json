@@ -1,0 +1,8 @@
+{
+  "background": 0,
+  "lungs": 1,
+  "heart": 2,
+  "liver": 3,
+  "kidneys": 4,
+  "spleen": 5
+}

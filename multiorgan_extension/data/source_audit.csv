@@ -1,0 +1,113 @@
+patient_id,source_split,study_type,width,height,slices,spacing_x,spacing_y,spacing_z,lungs_masks_complete,lungs_missing_masks,lungs_positive_slices,heart_masks_complete,heart_missing_masks,heart_positive_slices,liver_masks_complete,liver_missing_masks,liver_positive_slices,kidneys_masks_complete,kidneys_missing_masks,kidneys_positive_slices,spleen_masks_complete,spleen_missing_masks,spleen_positive_slices
+s0004,train,ct thorax-abdomen-pelvis,255,177,440,1.5,1.5,1.5,True,,148,True,,62,True,,114,True,,91,True,,125
+s0011,train,ct neck-thorax-abdomen-pelvis,311,311,431,1.5,1.5,1.5,True,,201,True,,67,True,,133,True,,85,True,,54
+s0024,train,ct thorax-abdomen,287,287,486,1.5,1.5,1.5,True,,205,True,,61,True,,119,True,,74,True,,74
+s0028,train,ct neck-thorax-abdomen-pelvis,299,299,394,1.5,1.5,1.5,True,,157,True,,58,True,,100,True,,70,True,,61
+s0029,test,ct thorax-abdomen-pelvis,300,300,422,1.5,1.5,1.5,True,,175,True,,67,True,,72,True,,69,True,,62
+s0038,test,ct neck-thorax-abdomen-pelvis,240,240,333,1.5,1.5,1.5,True,,76,True,,24,True,,125,True,,98,True,,93
+s0040,test,ct thorax-abdomen-pelvis,291,291,421,1.5,1.5,1.5,True,,188,True,,71,True,,109,True,,92,True,,73
+s0050,train,ct thorax-abdomen,261,182,399,1.5,1.5,1.5,True,,190,True,,66,True,,126,True,,67,True,,74
+s0058,train,ct thorax-abdomen-pelvis,298,298,325,1.5,1.5,1.5,True,,79,True,,52,True,,128,True,,83,True,,80
+s0059,train,ct thorax-abdomen-pelvis,233,233,449,1.5,1.5,1.5,True,,144,True,,58,True,,108,True,,107,True,,104
+s0065,train,ct angiography neck-thx-abd-pelvis-leg,243,243,409,1.5,1.5,1.5,True,,178,True,,69,True,,138,True,,85,True,,67
+s0070,train,ct neck-thorax-abdomen-pelvis,242,242,270,1.5,1.5,1.5,True,,190,True,,67,True,,105,True,,67,True,,49
+s0071,train,ct thorax-abdomen-pelvis,308,308,278,1.5,1.5,1.5,True,,170,True,,55,True,,104,True,,74,True,,52
+s0086,train,ct neck-thorax-abdomen-pelvis,273,430,430,1.5,1.5,1.5,True,,186,True,,62,True,,92,True,,78,True,,54
+s0089,train,ct neck-thorax-abdomen-pelvis,221,221,263,1.5,1.5,1.5,True,,71,True,,21,True,,92,True,,64,True,,53
+s0091,train,ct angiography neck-thx-abd-pelvis-leg,312,312,437,1.5,1.5,1.5,True,,183,True,,57,True,,96,True,,77,True,,46
+s0102,train,ct thorax-abdomen,369,152,369,1.5,1.5,1.5,True,,206,True,,81,True,,69,True,,42,True,,59
+s0108,train,ct neck-thorax-abdomen-pelvis,288,288,293,1.5,1.5,1.5,True,,59,True,,16,True,,113,True,,81,True,,92
+s0123,val,ct neck-thorax-abdomen-pelvis,267,194,213,1.5,1.5,1.5,True,,174,True,,56,True,,82,True,,19,True,,59
+s0141,train,ct neck-thorax-abdomen-pelvis,406,168,406,1.5,1.5,1.5,True,,172,True,,57,True,,104,True,,92,True,,66
+s0145,train,ct angiography neck-thx-abd-pelvis-leg,222,219,447,1.5,1.5,1.5,True,,190,True,,59,True,,113,True,,79,True,,69
+s0146,train,ct thorax-abdomen-pelvis,259,176,211,1.5,1.5,1.5,True,,174,True,,62,True,,49,True,,0,True,,31
+s0162,train,ct thorax-abdomen-pelvis,290,245,199,1.5,1.5,1.5,True,,182,True,,55,True,,56,True,,0,True,,34
+s0163,train,ct angiography neck-thx-abd-pelvis-leg,291,291,440,1.5,1.5,1.5,True,,213,True,,78,True,,135,True,,74,True,,66
+s0165,train,ct thorax-abdomen,304,304,91,1.5,1.5,1.5,True,,80,True,,30,True,,80,True,,13,True,,56
+s0174,train,ct neck-thorax-abdomen-pelvis,194,133,253,1.5,1.5,1.5,True,,43,True,,27,True,,91,True,,94,True,,69
+s0175,train,ct thorax-abdomen-pelvis,253,253,159,1.5,1.5,1.5,True,,146,True,,66,True,,19,True,,0,True,,3
+s0190,train,ct thorax-abdomen-pelvis,257,257,237,1.5,1.5,1.5,True,,35,True,,7,True,,115,True,,62,True,,67
+s0192,train,ct neck-thorax-abdomen-pelvis,239,136,296,1.5,1.5,1.5,True,,45,True,,16,True,,100,True,,89,True,,59
+s0196,train,ct angiography neck-thx-abd-pelvis-leg,295,295,367,1.5,1.5,1.5,True,,134,True,,57,True,,89,True,,64,True,,64
+s0199,train,ct thorax-abdomen-pelvis,331,331,62,1.5,1.5,1.5,True,,54,True,,41,True,,54,True,,2,True,,42
+s0212,train,ct thorax-abdomen,262,184,327,1.5,1.5,1.5,True,,61,True,,52,True,,135,True,,86,True,,81
+s0227,train,ct thorax-abdomen-pelvis,264,264,247,1.5,1.5,1.5,True,,54,True,,35,True,,142,True,,94,True,,74
+s0241,train,ct thorax-abdomen-pelvis,257,257,171,1.5,1.5,1.5,True,,160,True,,57,True,,50,True,,2,True,,31
+s0248,train,ct neck-thorax-abdomen-pelvis,299,299,280,1.5,1.5,1.5,True,,55,True,,25,True,,112,True,,77,True,,69
+s0250,train,ct neck-thorax-abdomen-pelvis,307,307,301,1.5,1.5,1.5,True,,64,True,,24,True,,116,True,,82,True,,78
+s0260,train,ct neck-thorax-abdomen-pelvis,366,424,283,1.5,1.5,1.5,True,,47,True,,31,True,,115,True,,79,True,,85
+s0285,train,ct thorax-abdomen-pelvis,333,333,181,1.5,1.5,1.5,True,,170,True,,54,True,,42,True,,7,True,,42
+s0287,train,ct angiography neck-thx-abd-pelvis-leg,317,317,835,1.5,1.5,1.5,True,,152,True,,61,True,,107,True,,79,True,,54
+s0291,test,ct neck-thorax-abdomen-pelvis,251,226,251,1.5,1.5,1.5,True,,71,True,,25,True,,114,True,,82,True,,47
+s0299,train,ct thorax-abdomen,270,112,270,1.5,1.5,1.5,True,,165,True,,63,True,,55,True,,11,True,,39
+s0300,train,ct thorax-abdomen-pelvis,325,325,278,1.5,1.5,1.5,True,,45,True,,11,True,,99,True,,80,True,,40
+s0307,train,ct neck-thorax-abdomen-pelvis,240,240,287,1.5,1.5,1.5,True,,64,True,,22,True,,85,True,,59,True,,51
+s0321,train,ct neck-thorax-abdomen-pelvis,272,272,303,1.5,1.5,1.5,True,,76,True,,31,True,,129,True,,92,True,,63
+s0322,train,ct thorax-abdomen-pelvis,299,299,209,1.5,1.5,1.5,True,,178,True,,67,True,,60,True,,0,True,,37
+s0327,train,ct angiography neck-thx-abd-pelvis-leg,222,166,429,1.5,1.5,1.5,True,,152,True,,78,True,,93,True,,68,True,,63
+s0331,train,ct thorax-abdomen,253,253,209,1.5,1.5,1.5,True,,176,True,,73,True,,74,True,,45,True,,57
+s0332,train,ct thorax-abdomen-pelvis,269,269,505,1.5,1.5,1.5,True,,177,True,,58,True,,119,True,,87,True,,48
+s0334,train,ct neck-thorax-abdomen-pelvis,291,291,469,1.5,1.5,1.5,True,,134,True,,65,True,,107,True,,81,True,,82
+s0336,train,ct angiography neck-thx-abd-pelvis-leg,123,123,130,1.5,1.5,1.5,True,,130,True,,62,True,,47,True,,0,True,,28
+s0341,train,ct thorax-abdomen,247,247,275,1.5,1.5,1.5,True,,53,True,,20,True,,121,True,,82,True,,57
+s0344,train,ct thorax-abdomen-pelvis,283,283,384,1.5,1.5,1.5,True,,149,True,,59,True,,114,True,,86,True,,66
+s0347,train,ct angiography neck-thx-abd-pelvis-leg,95,95,130,1.5,1.5,1.5,True,,130,True,,61,True,,27,True,,0,True,,10
+s0350,train,ct thorax-abdomen-pelvis,266,266,415,1.5,1.5,1.5,True,,148,True,,58,True,,123,True,,73,True,,53
+s0353,train,ct thorax-abdomen,47,129,309,1.5,1.5,1.5,True,,85,True,,46,True,,47,True,,0,True,,0
+s0354,train,ct thorax-abdomen,247,247,238,1.5,1.5,1.5,True,,198,True,,74,True,,70,True,,30,True,,61
+s0355,train,ct thorax-abdomen,259,259,325,1.5,1.5,1.5,True,,62,True,,36,True,,125,True,,80,True,,68
+s0362,train,ct neck-thorax-abdomen-pelvis,285,285,418,1.5,1.5,1.5,True,,178,True,,65,True,,81,True,,81,True,,35
+s0367,train,ct angiography neck-thx-abd-pelvis-leg,212,212,205,1.5,1.5,1.5,True,,194,True,,72,True,,53,True,,13,True,,32
+s0369,train,ct neck-thorax-abdomen-pelvis,248,248,439,1.5,1.5,1.5,True,,178,True,,61,True,,111,True,,81,True,,84
+s0370,train,ct thorax-abdomen-pelvis,437,202,437,1.5,1.5,1.5,True,,162,True,,59,True,,114,True,,76,True,,60
+s0371,train,ct thorax-abdomen-pelvis,233,233,283,1.5,1.5,1.5,True,,163,True,,61,True,,113,True,,75,True,,41
+s0375,train,ct thorax-abdomen-pelvis,259,259,440,1.5,1.5,1.5,True,,176,True,,67,True,,121,True,,71,True,,87
+s0376,train,ct angiography neck-thx-abd-pelvis-leg,125,125,167,1.5,1.5,1.5,True,,155,True,,65,True,,50,True,,0,True,,35
+s0377,train,ct angiography neck-thx-abd-pelvis-leg,248,248,259,1.5,1.5,1.5,True,,164,True,,62,True,,33,True,,0,True,,14
+s0383,train,ct thorax-abdomen-pelvis,247,145,385,1.5,1.5,1.5,True,,160,True,,59,True,,91,True,,84,True,,35
+s0389,train,ct angiography neck-thx-abd-pelvis-leg,171,171,110,1.5,1.5,1.5,True,,109,True,,60,True,,44,True,,0,True,,18
+s0393,train,ct angiography neck-thx-abd-pelvis-leg,221,221,206,1.5,1.5,1.5,True,,185,True,,71,True,,58,True,,8,True,,47
+s0394,train,ct thorax-abdomen,225,225,275,1.5,1.5,1.5,True,,184,True,,71,True,,110,True,,58,True,,52
+s0401,train,ct thorax-abdomen,233,233,295,1.5,1.5,1.5,True,,53,True,,22,True,,112,True,,67,True,,44
+s0402,train,ct thorax-abdomen-pelvis,264,264,429,1.5,1.5,1.5,True,,155,True,,61,True,,124,True,,84,True,,49
+s0408,train,ct neck-thorax-abdomen-pelvis,279,279,391,1.5,1.5,1.5,True,,181,True,,56,True,,107,True,,64,True,,63
+s0420,val,ct angiography neck-thx-abd-pelvis-leg,209,209,219,1.5,1.5,1.5,True,,208,True,,76,True,,54,True,,13,True,,34
+s0421,train,ct thorax-abdomen-pelvis,245,245,171,1.5,1.5,1.5,True,,157,True,,61,True,,56,True,,0,True,,23
+s0422,train,ct thorax-abdomen,247,247,226,1.5,1.5,1.5,True,,186,True,,74,True,,99,True,,62,True,,51
+s0423,test,ct neck-thorax-abdomen-pelvis,272,272,441,1.5,1.5,1.5,True,,196,True,,64,True,,112,True,,94,True,,68
+s0428,train,ct thorax-abdomen,307,307,317,1.5,1.5,1.5,True,,63,True,,36,True,,163,True,,102,True,,134
+s0429,train,ct thorax-abdomen-pelvis,254,254,433,1.5,1.5,1.5,True,,190,True,,65,True,,111,True,,81,True,,54
+s0431,train,ct angiography neck-thx-abd-pelvis-leg,250,250,235,1.5,1.5,1.5,True,,182,True,,72,True,,91,True,,45,True,,37
+s0433,train,ct thorax-abdomen,233,233,175,1.5,1.5,1.5,True,,145,True,,62,True,,66,True,,15,True,,51
+s0436,train,ct thorax-abdomen-pelvis,238,158,421,1.5,1.5,1.5,True,,176,True,,74,True,,111,True,,95,True,,79
+s0437,train,ct thorax-abdomen,294,180,294,1.5,1.5,1.5,True,,176,True,,58,True,,47,True,,0,True,,29
+s0438,train,ct thorax-abdomen,255,255,202,1.5,1.5,1.5,True,,160,True,,65,True,,63,True,,20,True,,47
+s0440,test,ct thorax-abdomen-pelvis,255,255,422,1.5,1.5,1.5,True,,170,True,,62,True,,100,True,,74,True,,54
+s0446,train,ct thorax-abdomen-pelvis,239,239,427,1.5,1.5,1.5,True,,196,True,,74,True,,86,True,,88,True,,65
+s0447,train,ct thorax-abdomen-pelvis,285,285,427,1.5,1.5,1.5,True,,182,True,,63,True,,101,True,,76,True,,55
+s0455,train,ct thorax-abdomen,220,220,207,1.5,1.5,1.5,True,,180,True,,70,True,,72,True,,40,True,,36
+s0456,train,ct neck-thorax-abdomen-pelvis,265,265,390,1.5,1.5,1.5,True,,164,True,,67,True,,120,True,,68,True,,61
+s0461,train,ct neck-thorax-abdomen-pelvis,269,269,447,1.5,1.5,1.5,True,,203,True,,72,True,,129,True,,65,True,,71
+s0467,train,ct angiography neck-thx-abd-pelvis-leg,320,320,495,1.5,1.5,1.5,True,,130,True,,57,True,,128,True,,81,True,,65
+s0470,test,ct thorax-abdomen,233,233,228,1.5,1.5,1.5,True,,205,True,,80,True,,67,True,,23,True,,52
+s0472,train,ct thorax-abdomen-pelvis,296,296,393,1.5,1.5,1.5,True,,164,True,,59,True,,97,True,,77,True,,52
+s0473,train,ct thorax-abdomen,243,243,289,1.5,1.5,1.5,True,,60,True,,23,True,,88,True,,71,True,,52
+s0476,train,ct neck-thorax-abdomen-pelvis,283,283,463,1.5,1.5,1.5,True,,210,True,,67,True,,89,True,,69,True,,19
+s0477,train,ct neck-thorax-abdomen-pelvis,243,243,404,1.5,1.5,1.5,True,,169,True,,85,True,,104,True,,90,True,,68
+s0483,train,ct thorax-abdomen-pelvis,266,266,444,1.5,1.5,1.5,True,,192,True,,70,True,,122,True,,112,True,,65
+s0484,train,ct thorax-abdomen-pelvis,241,241,421,1.5,1.5,1.5,True,,173,True,,66,True,,102,True,,85,True,,53
+s0487,train,ct thorax-abdomen-pelvis,214,214,203,1.5,1.5,1.5,True,,173,True,,76,True,,53,True,,4,True,,44
+s0494,train,ct thorax-abdomen,233,233,435,1.5,1.5,1.5,True,,201,True,,68,True,,118,True,,106,True,,39
+s0498,train,ct thorax-abdomen-pelvis,237,237,225,1.5,1.5,1.5,True,,190,True,,70,True,,64,True,,30,True,,52
+s0499,test,ct thorax-abdomen,233,233,371,1.5,1.5,1.5,True,,176,True,,57,True,,100,True,,71,True,,61
+s0500,train,ct neck-thorax-abdomen-pelvis,307,307,354,1.5,1.5,1.5,True,,55,True,,24,True,,116,True,,75,True,,101
+s0502,train,ct thorax-abdomen-pelvis,215,215,402,1.5,1.5,1.5,True,,191,True,,63,True,,126,True,,99,True,,92
+s0507,train,ct neck-thorax-abdomen-pelvis,252,252,441,1.5,1.5,1.5,True,,184,True,,68,True,,108,True,,67,True,,68
+s0509,train,ct thorax-abdomen,227,227,315,1.5,1.5,1.5,True,,75,True,,51,True,,136,True,,116,True,,78
+s0510,train,ct neck-thorax-abdomen-pelvis,209,209,197,1.5,1.5,1.5,True,,184,True,,66,True,,76,True,,7,True,,53
+s0516,train,ct thorax-abdomen-pelvis,253,253,413,1.5,1.5,1.5,True,,197,True,,68,True,,118,True,,73,True,,76
+s0519,train,ct thorax-abdomen-pelvis,283,283,433,1.5,1.5,1.5,True,,181,True,,61,True,,103,True,,70,True,,50
+s0536,train,ct neck-thorax-abdomen-pelvis,269,269,426,1.5,1.5,1.5,True,,180,True,,56,True,,104,True,,111,True,,53
+s0542,train,ct thorax-abdomen,232,311,311,1.5,1.5,1.5,True,,61,True,,38,True,,104,True,,83,True,,90
+s0543,test,ct thorax-abdomen-pelvis,301,301,463,1.5,1.5,1.5,True,,169,True,,62,True,,176,True,,102,True,,76
+s0546,val,ct thorax-abdomen-pelvis,304,304,458,1.5,1.5,1.5,True,,202,True,,63,True,,113,True,,87,True,,61
