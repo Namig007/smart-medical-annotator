@@ -52,7 +52,8 @@ The program uses a CUDA GPU when one is available and otherwise uses the CPU.
 3. Inspect `training_curves.png` and the model evaluation figures.
 4. Open `notebooks/Colab_Training.ipynb` to review the Colab training.
 5. Run `smart_annotator.py` to test both interface tabs.
-6. Open `docs/index.html` to review the static project website.
+6. Start a local server for `docs/` or open the GitHub Pages address to test
+   browser-based prediction and mask correction.
 
 ## Data included in this package
 

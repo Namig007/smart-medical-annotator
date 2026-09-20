@@ -89,19 +89,21 @@ The five-organ CT model achieved mean Dice **0.9005** and mean IoU **0.8261**
 on 750 held-out slices from 17 patients. Its data preparation, Colab notebook,
 evaluation and interface files are in `multiorgan_extension/`.
 
-## Project website
+## Browser application
 
-A static project website is available in `docs/index.html`. It contains an
-interactive explorer with saved predictions from the held-out test set,
-training curves, per-organ metrics and project limitations. To preview it:
+A working browser version is available in `docs/index.html`. It loads the
+exported ONNX checkpoint and performs five-organ prediction directly in the
+browser. It supports prepared test slices, uploaded PNG or JPEG images, organ
+visibility controls, overlay opacity, per-slice metrics when a reference mask
+is available, mask download, and brush/eraser correction. To run it locally:
 
 ```powershell
 python -m http.server 8000 --directory docs
 ```
 
 Open `http://127.0.0.1:8000`. GitHub Pages publication instructions are in
-`docs/GITHUB_PAGES.md`. The hosted page presents prepared examples; arbitrary
-image upload and mask editing remain in the local Python application.
+`docs/GITHUB_PAGES.md`. The prediction is processed on the user's device; an
+uploaded image is not sent to a prediction server.
 
 ## Check the project
 
