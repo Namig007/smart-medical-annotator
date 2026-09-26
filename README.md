@@ -15,6 +15,7 @@ This is not a diagnostic system.
 - Hide or show individual organ classes.
 - Correct one organ layer at a time and save a class-index mask.
 - Download masks containing class values from 0 to 5.
+- Manually annotate a 3D MRI volume and export a NIfTI mask.
 - Keep the completed editable chest X-ray lung workflow in a separate tab.
 - Record annotation time and the amount of correction.
 - Rank validation images by prediction uncertainty.
@@ -104,6 +105,12 @@ python -m http.server 8000 --directory docs
 Open `http://127.0.0.1:8000`. GitHub Pages publication instructions are in
 `docs/GITHUB_PAGES.md`. The prediction is processed on the user's device; an
 uploaded image is not sent to a prediction server.
+
+The separate `docs/mri_annotator.html` page provides manual annotation of
+three-dimensional NIfTI MRI volumes. It supports axial, coronal and sagittal
+slice views, five annotation labels, brush and eraser tools, undo, mask
+opacity control and NIfTI mask export. This page does not use a prediction
+model.
 
 ## Check the project
 

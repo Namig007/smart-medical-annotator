@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Manual slice-based annotation of three-dimensional MRI volumes.">
+  <title>3D MRI Annotation - Smart Medical Annotator</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/mri_annotator.css">
+  <script defer src="assets/runtime/nifti-reader-min.js"></script>
+  <script defer src="assets/mri_annotator.js"></script>
+</head>
+<body>
+  <header class="mri-header">
+    <a class="brand" href="index.html">
+      <img src="assets/logo.svg" alt="" width="36" height="36">
+      <span>Smart Medical Annotator</span>
+    </a>
+    <nav aria-label="Application sections">
+      <a href="index.html">2D CT prediction</a>
+      <a class="active" href="mri_annotator.html" aria-current="page">3D MRI annotation</a>
+    </nav>
+  </header>
+
+  <main class="mri-shell">
+    <section class="page-heading">
+      <div>
+        <p class="eyebrow">Manual volume annotation</p>
+        <h1>3D MRI annotation</h1>
+        <p>Open a NIfTI volume, annotate its slices and export the complete three-dimensional mask.</p>
+      </div>
+      <p class="notice">Manual annotation only. No prediction model is used.</p>
+    </section>
+
+    <section class="annotation-layout">
+      <aside class="control-panel card">
+        <div class="control-section">
+          <h2>Open MRI volume</h2>
+          <label class="file-picker" for="mri-file">
+            <strong>Select NIfTI file</strong>
+            <span>.nii or .nii.gz</span>
+            <input id="mri-file" type="file" accept=".nii,.nii.gz,application/gzip">
+          </label>
+          <dl class="volume-details">
+            <div><dt>File</dt><dd id="volume-name">No volume loaded</dd></div>
+            <div><dt>Dimensions</dt><dd id="volume-dimensions">-</dd></div>
+            <div><dt>Voxel size</dt><dd id="voxel-size">-</dd></div>
+            <div><dt>Annotated</dt><dd id="annotated-count">0 voxels</dd></div>
+          </dl>
+        </div>
+
+        <fieldset class="control-section" disabled id="view-controls">
+          <legend>Slice view</legend>
+          <div class="plane-buttons" role="group" aria-label="MRI plane">
+            <button class="active" type="button" data-plane="axial">Axial</button>
+            <button type="button" data-plane="coronal">Coronal</button>
+            <button type="button" data-plane="sagittal">Sagittal</button>
+          </div>
+          <label class="range-label" for="slice-slider">
+            <span>Slice</span><output id="slice-value">-</output>
+          </label>
+          <input id="slice-slider" type="range" min="0" max="0" value="0">
+        </fieldset>
+
+        <fieldset class="control-section" disabled id="draw-controls">
+          <legend>Annotation</legend>
+          <label for="annotation-label">Label</label>
+          <select id="annotation-label">
+            <option value="1">Label 1 - red</option>
+            <option value="2">Label 2 - green</option>
+            <option value="3">Label 3 - blue</option>
+            <option value="4">Label 4 - yellow</option>
+            <option value="5">Label 5 - purple</option>
+          </select>
+
+          <div class="tool-options">
+            <label><input type="radio" name="mri-tool" value="draw" checked> Draw</label>
+            <label><input type="radio" name="mri-tool" value="erase"> Erase</label>
+          </div>
+
+          <label class="range-label" for="mri-brush-size">
+            <span>Brush diameter</span><output id="mri-brush-value">8 voxels</output>
+          </label>
+          <input id="mri-brush-size" type="range" min="1" max="30" value="8">
+
+          <label class="range-label" for="mri-opacity">
+            <span>Mask opacity</span><output id="mri-opacity-value">50%</output>
+          </label>
+          <input id="mri-opacity" type="range" min="10" max="90" value="50" step="5">
+
+          <div class="action-grid">
+            <button id="undo-stroke" class="button secondary" type="button" disabled>Undo</button>
+            <button id="clear-slice" class="button secondary" type="button">Clear slice</button>
+            <button id="clear-volume" class="button danger" type="button">Clear volume</button>
+            <button id="export-mask" class="button primary" type="button">Export mask</button>
+          </div>
+        </fieldset>
+      </aside>
+
+      <section class="viewer-panel card">
+        <div class="viewer-heading">
+          <div>
+            <h2 id="viewer-title">MRI slice</h2>
+            <p id="viewer-description">Select a NIfTI volume to begin.</p>
+          </div>
+          <div class="label-key" aria-label="Annotation label colors">
+            <span><i class="label-one"></i>1</span>
+            <span><i class="label-two"></i>2</span>
+            <span><i class="label-three"></i>3</span>
+            <span><i class="label-four"></i>4</span>
+            <span><i class="label-five"></i>5</span>
+          </div>
+        </div>
+
+        <div class="canvas-frame">
+          <canvas id="mri-canvas" width="512" height="512" aria-label="MRI annotation canvas"></canvas>
+          <div id="empty-viewer" class="empty-viewer">
+            <strong>No MRI volume loaded</strong>
+            <span>Select a .nii or .nii.gz file from the control panel.</span>
+          </div>
+        </div>
+
+        <div id="mri-status" class="status-message" role="status" aria-live="polite">
+          The MRI file and annotation remain in this browser.
+        </div>
+      </section>
+    </section>
+
+    <section class="instructions card">
+      <article><strong>1. Load</strong><span>Select a three-dimensional NIfTI MRI file.</span></article>
+      <article><strong>2. Navigate</strong><span>Choose a plane and move through its slices.</span></article>
+      <article><strong>3. Annotate</strong><span>Draw or erase labels directly on each slice.</span></article>
+      <article><strong>4. Export</strong><span>Save the labels as a three-dimensional NIfTI mask.</span></article>
+    </section>
+  </main>
+
+  <footer>
+    <strong>Smart Medical Annotator</strong>
+    <span>Manual 3D MRI annotation</span>
+  </footer>
+</body>
+</html>
