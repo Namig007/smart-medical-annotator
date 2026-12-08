@@ -1,5 +1,7 @@
 # Smart Medical Annotator
 
+[Try the live demo](https://namig007.github.io/smart-medical-annotator/)
+
 Smart Medical Annotator is a local medical-image segmentation demonstration.
 It contains a five-organ CT model and the original binary chest X-ray lung
 workflow. Both models use 2D images.
